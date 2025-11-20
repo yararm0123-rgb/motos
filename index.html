@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motos Lolita  – Página principal</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background-color: #f3f3f3;
+        }
+
+        /* Encabezado */
+        header {
+            background-color: #222;
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        /* Menú */
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #ff4b2b;
+            padding: 10px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .contacto {
+            background-color: white;
+            color: #ff4b2b;
+            padding: 6px 12px;
+            border-radius: 5px;
+            border: 2px solid white;
+        }
+
+        .contacto:hover {
+            background-color: #ff4b2b;
+            color: white;
+        }
+
+        /* Sección de inicio */
+        .hero {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .hero img {
+            width: 80%;
+            max-width: 800px;
+            border-radius: 15px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+        }
+
+        .hero h2 {
+            margin-top: 15px;
+            color: #222;
+        }
+
+        /* Sección quienes somos */
+        .quienes-somos {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #ffffff;
+            margin-top: 60px;
+            box-shadow: 0px -2px 10px rgba(0,0,0,0.1);
+        }
+
+        .quienes-somos h2 {
+            color: #222;
+        }
+
+        .quienes-somos p {
+            max-width: 800px;
+            margin: 0 auto 20px auto;
+            color: #333;
+        }
+
+        .galeria {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .galeria img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+        }
+
+        /* Pie de página */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🏍️ Motos Lolita</h1>
+        <p>Pasión, velocidad y estilo sobre dos ruedas</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#quienes-somos">Quiénes somos</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#contacto" class="contacto">Contáctanos</a>
+    </nav>
+
+    <!-- Sección de inicio -->
+    <section id="inicio" class="hero">
+        <img src="https://cdn.pixabay.com/photo/2016/11/29/04/00/motorcycle-1868372_1280.jpg" alt="Moto deportiva">
+        <h2>Bienvenido a Motos  Don Ruedas</h2>
+        <p>Encuentra las mejores motocicletas, accesorios y servicios en un solo lugar.</p>
+    </section>
+
+    <!-- Sección quienes somos -->
+    <section id="quienes-somos" class="quienes-somos">
+        <h2>¿Quiénes somos?</h2>
+        <p>
+            En <strong>Motos  Don Ruedas</strong> somos una empresa mexicana dedicada a la venta de motocicletas, refacciones y accesorios de la mejor calidad.
+            Nuestra misión es ofrecer productos confiables, precios justos y un servicio excepcional a todos los amantes de la velocidad.
+        </p>
+        <p>
+            Desde 2010 trabajamos para impulsar la pasión por las dos ruedas, representando marcas líderes y apoyando a los motociclistas de todo el país.
+        </p>
+
+        <div class="galeria">
+            <img src="https://cdn.pixabay.com/photo/2017/05/31/13/14/motorcycle-2361467_1280.jpg" alt="Moto en carretera">
+            <img src="https://cdn.pixabay.com/photo/2016/11/18/16/01/motorbike-1836955_1280.jpg" alt="Taller de motos">
+            <img src="https://cdn.pixabay.com/photo/2017/07/31/11/21/motorbike-2553921_1280.jpg" alt="Motocicleta deportiva">
+        </div>
+    </section>
+
+    <!-- Sección ubicación (por ahora vacía) -->
+    <section id="ubicacion" style="text-align:center; padding:40px;">
+        <h2>Ubicación</h2>
+        <p>Próximamente agregaremos nuestro mapa y dirección exacta.</p>
+    </section>
+
+    <!-- Sección contacto (por ahora vacía) -->
+    <section id="contacto" style="text-align:center; padding:40px;">
+        <h2>Contáctanos</h2>
+        <p>Para más información, envíanos un mensaje a: <strong>contacto@motospower.com</strong></p>
+        <p>O visítanos en nuestras redes sociales.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Motos Don Ruedas | Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
